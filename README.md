@@ -113,6 +113,82 @@ python3 innago_agent.py tools     # list Cotlet.dev tools
 python3 innago_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Innago
+
+These are real jobs Innago users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Innago account.
+
+### Rent and late fees
+
+#### Can AI chase late rent in Innago for me?
+
+Yes. Innago can send rent reminders on its own. With Cotlet, ChatGPT or Claude reads the unpaid invoices and late fees under Invoices and Payments in your signed-in Innago account and drafts a message for each tenant. Nothing is sent until you say yes.
+
+Ask your agent: "On the 2nd, list tenants with unpaid invoices in Innago, the amount and late fees, and draft a reminder to each. Send nothing yet."
+
+As an API endpoint: Yes. Save the unpaid-invoice check as an endpoint in Cotlet and call it on the 2nd of each month from n8n, Make or Zapier to get the list on your phone.
+
+#### Can Innago send rent reminders and late fees automatically?
+
+Partly. Innago sends rent reminders on its own. With Cotlet, your agent reads the unpaid invoices and late fees in your Innago account and lists the tenants who are overdue with no fee or an odd fee, so you can check them against your lease.
+
+Ask your agent: "List my overdue Innago invoices with the late fee charged, and flag any with no fee or an amount that looks wrong."
+
+As an API endpoint: Yes. Save the overdue check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+### Tax and books
+
+#### How do I get my Innago numbers for Schedule E?
+
+Yes. Innago's reports open inside the app and no bulk export is described, so the numbers take clicking. With Cotlet, your agent reads Reports and Expenses for each property, totals the year and lists each vendor with what you paid, so you can check who needs a 1099.
+
+Ask your agent: "Pull this year's income and expenses per property from Innago for my Schedule E and list 1099 vendors."
+
+As an API endpoint: Yes. Save the yearly totals as an endpoint in Cotlet that returns JSON per property, and send it to Google Sheets from n8n or Make in January.
+
+#### Does Innago integrate with QuickBooks, and how do I get rent and expenses into my books?
+
+Partly. Innago's integrations page names QuickBooks, and its reports open inside Innago. With Cotlet, your agent reads last month's invoices, payments and expenses in Innago and enters the missing ones in QuickBooks Online, both signed in in your Cloud Browser. Nothing is entered until you say yes.
+
+Ask your agent: "Take last month's Innago payments and expenses and enter them in QuickBooks Online by property. Show me the list before you enter anything."
+
+As an API endpoint: Yes. Save the monthly ledger read as an endpoint in Cotlet and call it on the 1st from n8n, Make or Zapier to feed your books.
+
+#### Can AI put my Innago invoices and payments into a Google Sheet by property and tenant?
+
+Yes. With Cotlet, your agent reads last month's invoices and payments in your signed-in Innago account and adds one row each to your Google Sheet, with property, tenant, amount and date. Nothing is added until you say yes.
+
+Ask your agent: "Put every invoice and payment from last month in a sheet by property and tenant."
+
+As an API endpoint: Yes. Save the ledger read as an endpoint in Cotlet and call it on the 1st from n8n, Make or Zapier to fill the sheet.
+
+### Repairs
+
+#### Can AI list my open Innago maintenance tickets by property and age and draft an update to each tenant?
+
+Yes. With Cotlet, your agent reads the open tickets under Maintenance in your signed-in Innago account, sorts them by property and age, flags the urgent ones and drafts an update for each tenant. Nothing is sent until you say yes.
+
+Ask your agent: "List open maintenance tickets by property and age, flag the urgent ones and draft an update to each tenant. Send nothing yet."
+
+As an API endpoint: Yes. Save the ticket list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the urgent ones by email.
+
+### Leases and applicants
+
+#### Can AI find the Innago leases ending soon and draft the renewals?
+
+Yes. With Cotlet, your agent reads the Leases screen in your signed-in Innago account, lists leases ending in the next 60 days and drafts a renewal for each with the new rent you give it. Nothing is sent or changed until you say yes.
+
+Ask your agent: "Which Innago leases end in the next 60 days? Draft a renewal for each with the new rent after my OK."
+
+As an API endpoint: Yes. Save the leases-ending list as an endpoint in Cotlet and call it every month from n8n, Make or Zapier.
+
+#### Can AI compare this week's Innago applications and screening results and tell me what is missing?
+
+Yes. With Cotlet, your agent reads the Applications and Screening screens in your signed-in Innago account, compares the applicants side by side and lists what is missing for each one. Screening fees and payments stay in your own hands.
+
+Ask your agent: "Compare this week's applications and screening results and list what is missing for each applicant."
+
+As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier.
+
 ## Questions from Innago users
 
 **Does Innago have an API?**
